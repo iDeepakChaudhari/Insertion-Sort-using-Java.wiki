@@ -1,6 +1,6 @@
 Welcome to the Insertion-Sort-using-Java wiki!
 
-# ## Insertion Sort 1
+## Insertion Sort 1
 
 ## Sorting
 One common task for computers is to sort data. For example, people might want to see all their files on a computer sorted by size. Since sorting is a simple problem with many different possible solutions, it is often used to introduce the study of algorithms.
@@ -16,13 +16,18 @@ Since this is a learning exercise, it will not be the most efficient way of perf
 Assume you are given the array arr = [1,2,4,5,3] indexed 0 . . . 4. Store the value of arr[4]. Now test lower index values successively from 3 to 0 until you reach a value that is lower than arr[4], at arr[1] in this case. Each time your test fails, copy the value at the lower index to the current index and print your array. When the next lower indexed value is smaller than arr[4], insert the stored value at the current index and print the entire array.
 
 Example
+
 n = 5 arr = [1,2,4,5,3]
+
 
 Start at the rightmost index. Store the value of arr[4] = 3. Compare this to each element to the left until a smaller value is reached. Here are the results as described:
 
 1 2 4 5 5
+
 1 2 4 4 5
+
 1 2 3 4 5
+
 Function Description
 
 Complete the insertionSort1 function in the editor below.
@@ -30,6 +35,7 @@ Complete the insertionSort1 function in the editor below.
 insertionSort1 has the following parameter(s):
 
 n: an integer, the size of arr
+
 arr: an array of integers to sort
 Returns
 
@@ -44,17 +50,27 @@ Output Format Print the array as a row of space-separated integers each time the
 Sample Input
 
 5
+
 2 4 6 8 3
+
 Sample Output
 
 2 4 6 8 8 
+
 2 4 6 6 8 
+
 2 4 4 6 8 
+
 2 3 4 6 8 
+
 Explanation
 
 3 is removed from the end of the array.
+
 In the 1st line, 8>3 so 8 is shifted one cell to the right.
+
 In the 2nd line, 6>3 so 6 is shifted one cell to the right.
+
 In the 3rd line, 4>3 so 4 is shifted one cell to the right.
+
 In the 4th line, 2<3 so 3 is placed at position 1.
